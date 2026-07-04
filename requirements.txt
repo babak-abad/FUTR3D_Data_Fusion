@@ -1,0 +1,13 @@
+# FUTR3D camera + radar fusion demo.
+#
+# GPU (recommended) — install a CUDA build of torch/torchvision that matches
+# your driver. These wheels are for CUDA 12.1 (NVIDIA driver >= 528 on Windows):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+#
+# CPU-only fallback:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+numpy
+matplotlib
+pillow
